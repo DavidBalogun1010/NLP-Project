@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Illustrative Jobs | Smart Resume Screening{% endblock %}
+
+{% block content %}
+  <h1>Open illustrative jobs</h1>
+  <p>These fictional roles are for research demonstration only and are not official vacancies.</p>
+  {% if jobs %}
+    <ul>
+      {% for job in jobs %}
+        <li><a href="{% url 'jobs:open_detail' job.pk %}">{{ job.title }}</a></li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>There are no open illustrative jobs at this time.</p>
+  {% endif %}
+{% endblock %}

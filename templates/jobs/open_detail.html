@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}{{ job.title }} | Illustrative Job{% endblock %}
+
+{% block content %}
+  <p><a href="{% url 'jobs:open_list' %}">Back to open jobs</a></p>
+  <p>Illustrative role; not an official vacancy.</p>
+  <h1>{{ job.title }}</h1>
+  <p>{{ job.description|linebreaksbr }}</p>
+  {% if job.required_skills %}<h2>Required skills</h2><p>{{ job.required_skills|linebreaksbr }}</p>{% endif %}
+  {% if job.preferred_skills %}<h2>Preferred skills</h2><p>{{ job.preferred_skills|linebreaksbr }}</p>{% endif %}
+  {% if job.qualifications %}<h2>Qualifications</h2><p>{{ job.qualifications|linebreaksbr }}</p>{% endif %}
+  {% if job.experience_criteria %}<h2>Experience criteria</h2><p>{{ job.experience_criteria|linebreaksbr }}</p>{% endif %}
+  {% if job.eligibility_rules %}<h2>Illustrative mandatory criteria</h2><p>{{ job.eligibility_rules|linebreaksbr }}</p>{% endif %}
+  <p><a href="{% url 'applications:submit' job.pk %}">Apply with a synthetic CV</a></p>
+  <p>Only fictional synthetic CVs are accepted. Do not upload a real applicant CV.</p>
+{% endblock %}

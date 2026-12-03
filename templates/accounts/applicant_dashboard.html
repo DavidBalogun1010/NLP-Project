@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Applicant Portal | Smart Resume Screening{% endblock %}
+
+{% block content %}
+  <h1>Applicant portal</h1>
+  <p>Use synthetic data only. Do not upload or enter a real applicant CV in this research prototype.</p>
+  <p><a href="{% url 'jobs:open_list' %}">Browse open illustrative jobs</a></p>
+  <h2>Your applications</h2>
+  {% if applications %}
+    <ul>
+      {% for application in applications %}
+        <li>
+          {{ application.job.title }} — {{ application.get_status_display }}
+          <span>Document processing: {{ application.get_extraction_status_display }}</span>
+          {% if application.extraction_error %}<p>{{ application.extraction_error }}</p>{% endif %}
+          ({{ application.submitted_at|date:"Y-m-d H:i" }})
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>You have not submitted any applications.</p>
+  {% endif %}
+{% endblock %}

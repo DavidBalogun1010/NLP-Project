@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}HR Portal | Smart Resume Screening{% endblock %}
+
+{% block content %}
+  <h1>HR review portal</h1>
+  <p>Manage illustrative job postings and review applications with transparent relevance evidence.</p>
+  <p><a href="{% url 'jobs:manage_list' %}">Manage job postings</a></p>
+  <p><a href="{% url 'applications:hr_list' %}">Review submitted applications</a></p>
+  <p>Rankings will support human review only; the system will not automatically reject, shortlist, or select applicants.</p>
+{% endblock %}

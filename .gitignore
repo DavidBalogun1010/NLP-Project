@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+media/
+staticfiles/
+reports/generated/
+.pytest_cache/
+.coverage
+htmlcov/

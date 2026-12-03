@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Apply to {{ job.title }} | Smart Resume Screening{% endblock %}
+
+{% block content %}
+  <p><a href="{% url 'jobs:open_detail' job.pk %}">Back to job details</a></p>
+  <h1>Apply to {{ job.title }}</h1>
+  <p>This is an illustrative research job. Submit a fictional synthetic CV only. Files are stored locally and are not sent to an external service.</p>
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Submit application</button>
+  </form>
+{% endblock %}

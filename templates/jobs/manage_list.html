@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Manage Jobs | HR Portal{% endblock %}
+
+{% block content %}
+  <h1>Manage illustrative jobs</h1>
+  <p>All postings here are fictional research examples, not official vacancies.</p>
+  <p><a href="{% url 'jobs:create' %}">Create illustrative job</a></p>
+  {% if jobs %}
+    <table>
+      <thead><tr><th>Job</th><th>Status</th><th>Updated</th><th>Actions</th></tr></thead>
+      <tbody>
+        {% for job in jobs %}
+          <tr>
+            <td>{{ job.title }}</td>
+            <td>{% if job.is_open %}Open{% else %}Closed{% endif %}</td>
+            <td>{{ job.updated_at|date:"Y-m-d H:i" }}</td>
+            <td><a href="{% url 'jobs:edit' job.pk %}">Edit</a> · <a href="{% url 'applications:hr_job_review' job.pk %}">Review applications</a></td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <p>No illustrative jobs have been created.</p>
+  {% endif %}
+{% endblock %}

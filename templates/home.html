@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Project Home | Smart Resume Screening{% endblock %}
+
+{% block content %}
+  <h1>Smart Resume Screening Research Prototype</h1>
+  <p>This local prototype is inspired by the Jaiz Bank context. It is not an official Jaiz Bank system.</p>
+  <p>Use synthetic applications only. This prototype is not used for live recruitment and does not make hiring decisions.</p>
+  {% if user.is_authenticated %}
+    <p><a href="{% url 'accounts:dashboard' %}">Open your dashboard</a></p>
+  {% else %}
+    <p><a href="{% url 'accounts:login' %}">Log in to continue</a></p>
+  {% endif %}
+{% endblock %}

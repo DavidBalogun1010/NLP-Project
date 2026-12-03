@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}CV Unavailable | HR Portal{% endblock %}
+
+{% block content %}
+  <h1>Source CV unavailable</h1>
+  <p>The local file is missing or could not be opened. No new extraction or score was generated.</p>
+  <p><a href="{% url 'applications:hr_evidence' application.pk %}">Return to evidence review</a></p>
+{% endblock %}

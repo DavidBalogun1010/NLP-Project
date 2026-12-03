@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Submitted Applications | HR Portal{% endblock %}
+
+{% block content %}
+  <h1>Submitted applications</h1>
+  <p>Processing status describes document extraction only. No ranking or recruitment decision is made.</p>
+  {% if applications %}
+    <table>
+      <thead><tr><th>Candidate reference</th><th>Illustrative job</th><th>Application status</th><th>Document processing</th><th>Submitted</th><th>Evidence</th></tr></thead>
+      <tbody>
+        {% for application in applications %}
+          <tr>
+            <td>CAND-{{ application.applicant_id|stringformat:"06d" }}</td>
+            <td>{{ application.job.title }}</td>
+            <td>{{ application.get_status_display }}</td>
+            <td>{{ application.get_extraction_status_display }}</td>
+            <td>{{ application.submitted_at|date:"Y-m-d H:i" }}</td>
+            <td><a href="{% url 'applications:hr_evidence' application.pk %}">Inspect evidence</a> · <a href="{% url 'applications:hr_job_review' application.job_id %}">View job ranking</a></td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <p>No applications have been submitted.</p>
+  {% endif %}
+{% endblock %}

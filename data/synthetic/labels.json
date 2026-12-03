@@ -1,0 +1,218 @@
+[
+  {
+    "candidate_id": "CAND-009",
+    "job_id": "data-analyst",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-009 is not_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-001",
+    "job_id": "data-analyst",
+    "relevance_label": "highly_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-001 is highly_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-006",
+    "job_id": "data-analyst",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-006 is not_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-004",
+    "job_id": "data-analyst",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-004 is highly_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-008",
+    "job_id": "data-analyst",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-008 is partially_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-007",
+    "job_id": "data-analyst",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-007 is highly_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-003",
+    "job_id": "data-analyst",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-003 is not_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-002",
+    "job_id": "data-analyst",
+    "relevance_label": "partially_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-002 is partially_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-005",
+    "job_id": "data-analyst",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-005 is partially_relevant for data-analyst under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-009",
+    "job_id": "it-support-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-009 is not_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-001",
+    "job_id": "it-support-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-001 is highly_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-006",
+    "job_id": "it-support-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-006 is not_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-004",
+    "job_id": "it-support-officer",
+    "relevance_label": "highly_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-004 is highly_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-008",
+    "job_id": "it-support-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-008 is partially_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-007",
+    "job_id": "it-support-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-007 is highly_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-003",
+    "job_id": "it-support-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-003 is not_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-002",
+    "job_id": "it-support-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-002 is partially_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-005",
+    "job_id": "it-support-officer",
+    "relevance_label": "partially_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-005 is partially_relevant for it-support-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-009",
+    "job_id": "customer-service-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-009 is not_relevant for customer-service-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-001",
+    "job_id": "customer-service-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-001 is highly_relevant for customer-service-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-006",
+    "job_id": "customer-service-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-006 is not_relevant for customer-service-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-004",
+    "job_id": "customer-service-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-004 is highly_relevant for customer-service-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-008",
+    "job_id": "customer-service-officer",
+    "relevance_label": "partially_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-008 is partially_relevant for customer-service-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-007",
+    "job_id": "customer-service-officer",
+    "relevance_label": "highly_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-007 is highly_relevant for customer-service-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-003",
+    "job_id": "customer-service-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-003 is not_relevant for customer-service-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-002",
+    "job_id": "customer-service-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-002 is partially_relevant for customer-service-officer under the fixed rubric."
+  },
+  {
+    "candidate_id": "CAND-005",
+    "job_id": "customer-service-officer",
+    "relevance_label": "not_relevant",
+    "rubric_version": "synthetic-v1",
+    "reviewer_id": "synthetic-rubric-author",
+    "notes": "CAND-005 is partially_relevant for customer-service-officer under the fixed rubric."
+  }
+]

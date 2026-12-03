@@ -1,0 +1,81 @@
+[
+  {
+    "id": "data-analyst",
+    "title": "Illustrative Data Analyst",
+    "description": "Support internal reporting and data analysis for a local research and operations team.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Python",
+      "data cleaning"
+    ],
+    "preferred_skills": [
+      "statistics",
+      "A/B testing",
+      "dashboarding"
+    ],
+    "qualifications": [
+      "Bachelor's degree in statistics, economics, computer science, or related field"
+    ],
+    "experience": [
+      "minimum 2 years of analytical work using spreadsheets and reporting tools"
+    ],
+    "eligibility_rules": [
+      "Must show evidence of SQL and Excel-based analysis.",
+      "Must show a working understanding of data cleaning or reporting workflow."
+    ]
+  },
+  {
+    "id": "it-support-officer",
+    "title": "Illustrative IT Support Officer",
+    "description": "Provide front-line support for desktop, networking, and user troubleshooting in a local office environment.",
+    "required_skills": [
+      "Windows support",
+      "network troubleshooting",
+      "hardware support",
+      "IT support"
+    ],
+    "preferred_skills": [
+      "Active Directory",
+      "Office 365",
+      "ticketing systems"
+    ],
+    "qualifications": [
+      "HND or Bachelor's degree in IT or related field"
+    ],
+    "experience": [
+      "minimum 1 year of IT helpdesk or user support experience"
+    ],
+    "eligibility_rules": [
+      "Must show evidence of troubleshooting and user support work.",
+      "Must show at least one network or hardware support example."
+    ]
+  },
+  {
+    "id": "customer-service-officer",
+    "title": "Illustrative Customer Service Officer",
+    "description": "Handle customer inquiries, service issues, and issue logging for a public-facing service desk.",
+    "required_skills": [
+      "customer service",
+      "communication",
+      "CRM",
+      "problem solving"
+    ],
+    "preferred_skills": [
+      "cash handling",
+      "Excel",
+      "call center support"
+    ],
+    "qualifications": [
+      "OND, Diploma, or equivalent experience in customer-facing service work"
+    ],
+    "experience": [
+      "minimum 1 year of customer service or front-office support work"
+    ],
+    "eligibility_rules": [
+      "Must show evidence of customer-facing service or support experience.",
+      "Must demonstrate professional communication and issue handling."
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}Application Review | {{ job.title }}{% endblock %}
+
+{% block content %}
+  <p><a href="{% url 'jobs:manage_list' %}">Back to jobs</a></p>
+  <h1>Applications: {{ job.title }}</h1>
+  <p>Illustrative role; scores are relevance under the displayed criteria, not probabilities or hiring recommendations.</p>
+  <p>Configuration {{ score_configuration }}. Initial weights: skills {{ score_weights.skills|floatformat:2 }}, qualifications {{ score_weights.qualifications|floatformat:2 }}, experience {{ score_weights.experience|floatformat:2 }}, similarity {{ score_weights.similarity|floatformat:2 }}. Components without defined job criteria are omitted and remaining weights are proportionally renormalized.</p>
+  <p>Sort by: <a href="?sort=proposed">Proposed method</a> · <a href="?sort=keyword">Keyword baseline</a></p>
+  <p><a href="{% url 'applications:hr_job_export' job.pk %}">Export CSV</a></p>
+  {% if rows %}
+    <table>
+      <thead>
+        <tr>
+          <th>Candidate</th><th>Application status</th><th>Extraction</th><th>Keyword baseline</th>
+          <th>Skills</th><th>Qualifications</th><th>Experience</th><th>Similarity</th><th>Proposed relevance</th><th>Explanation</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in rows %}
+          <tr>
+            <td>{{ row.candidate_reference }}</td>
+            <td>
+              <form method="post" action="{% url 'applications:update_status' row.application.pk %}">
+                {% csrf_token %}
+                <select name="status" aria-label="Application status for {{ row.candidate_reference }}">
+                  {% for status_value, status_label in application_statuses %}
+                    <option value="{{ status_value }}" {% if row.application.status == status_value %}selected{% endif %}>{{ status_label }}</option>
+                  {% endfor %}
+                </select>
+                <button type="submit">Update</button>
+              </form>
+            </td>
+            <td>{{ row.application.get_extraction_status_display }}</td>
+            <td>{% if row.keyword_score != None %}{{ row.keyword_score|floatformat:2 }}{% else %}Not scored{% endif %}</td>
+            <td>{% if row.components.skills != None %}{{ row.components.skills|floatformat:2 }}{% else %}Not defined{% endif %}</td>
+            <td>{% if row.components.qualifications != None %}{{ row.components.qualifications|floatformat:2 }}{% else %}Not defined{% endif %}</td>
+            <td>{% if row.components.experience != None %}{{ row.components.experience|floatformat:2 }}{% else %}Not defined{% endif %}</td>
+            <td>{% if row.components.similarity != None %}{{ row.components.similarity|floatformat:2 }}{% else %}Not scored{% endif %}</td>
+            <td>{% if row.total_score != None %}{{ row.total_score|floatformat:2 }}{% else %}Not scored{% endif %}</td>
+            <td>
+              <details>
+                <summary>Inspect breakdown</summary>
+                <p>Baseline: {{ row.keyword_found }} of {{ row.keyword_total }} distinct non-mandatory criteria found.</p>
+                {% if row.active_weights %}
+                  <p>Effective weights and score contributions:</p>
+                  <ul>
+                    {% for item in row.contribution_details %}
+                      <li>
+                        {{ item.name }}: effective weight {{ item.weight|floatformat:3 }}, contribution {{ item.contribution|floatformat:2 }}.
+                        {% if item.total != None %}Evidence {{ item.found }}/{{ item.total }} criteria{% endif %}
+                        {% if item.weighted_total %}(required/preferred weighted evidence {{ item.weighted_found }}/{{ item.weighted_total }}){% endif %}
+                      </li>
+                    {% endfor %}
+                  </ul>
+                {% endif %}
+                {% if row.matched_evidence %}<p>Evidence found:</p><ul>{% for item in row.matched_evidence %}<li>{{ item.get_category_display }}: {{ item.criterion }} ({{ item.snippet }})</li>{% endfor %}</ul>{% endif %}
+                {% if row.missing_evidence %}<p>Not found in document:</p><ul>{% for item in row.missing_evidence %}<li>{{ item.get_category_display }}: {{ item.criterion }}</li>{% endfor %}</ul>{% endif %}
+                {% if row.eligibility_evidence %}<p>Mandatory eligibility evidence (separate from relevance score):</p><ul>{% for item in row.eligibility_evidence %}<li>{{ item.criterion }}: {{ item.get_status_display }}</li>{% endfor %}</ul>{% endif %}
+                <p><a href="{% url 'applications:hr_evidence' row.application.pk %}">Open evidence review and source CV</a></p>
+              </details>
+            </td>
+          </tr>
+          {% if row.unscored_reason %}<tr><td colspan="10">{{ row.unscored_reason }}</td></tr>{% endif %}
+        {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <p>No applications have been submitted for this job.</p>
+  {% endif %}
+  <p>Mandatory eligibility evidence is shown separately from relevance scores. “Not found” is not proof that an applicant lacks a criterion. Human review is required; the system does not automatically reject, shortlist, or select applicants.</p>
+{% endblock %}

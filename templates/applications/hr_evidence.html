@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Application Evidence | HR Portal{% endblock %}
+
+{% block content %}
+  <p><a href="{% url 'applications:hr_list' %}">Back to applications</a></p>
+  <h1>Candidate CAND-{{ application.applicant_id|stringformat:"06d" }}</h1>
+  <p>Illustrative job: {{ application.job.title }}</p>
+  <h2>Document processing</h2>
+  <p>{{ application.get_extraction_status_display }}</p>
+  <p><a href="{% url 'applications:hr_resume' application.pk %}">Download source CV for human review</a></p>
+  {% if application.extraction_time_ms != None %}<p>Processing time: {{ application.extraction_time_ms }} ms</p>{% endif %}
+  {% if application.extraction_error %}<p role="status">{{ application.extraction_error }}</p>{% endif %}
+  <p>“Not found in document” means the extractor did not locate evidence; it does not mean the applicant lacks the skill or qualification. Review the original CV. Do not treat extraction status as a hiring decision.</p>
+  <h2>Application status</h2>
+  <form method="post" action="{% url 'applications:update_status' application.pk %}">
+    {% csrf_token %}
+    <label for="application-status">Status</label>
+    <select id="application-status" name="status">
+      {% for status_value, status_label in application_statuses %}
+        <option value="{{ status_value }}" {% if application.status == status_value %}selected{% endif %}>{{ status_label }}</option>
+      {% endfor %}
+    </select>
+    <button type="submit">Update status</button>
+  </form>
+  {% if application.evidence_records.all %}
+    <table>
+      <thead><tr><th>Criterion type</th><th>Job criterion</th><th>Evidence status</th><th>Matched phrase</th><th>Document snippet</th></tr></thead>
+      <tbody>
+        {% for evidence in application.evidence_records.all %}
+          <tr>
+            <td>{{ evidence.get_category_display }}</td>
+            <td>{{ evidence.criterion }}</td>
+            <td>{{ evidence.get_status_display }}</td>
+            <td>{{ evidence.matched_phrase|default:"Not located" }}</td>
+            <td>{{ evidence.snippet|default:"No evidence snippet" }}</td>
+          </tr>
+        {% empty %}
+          <tr><td colspan="5">No explicit criteria were available to extract.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% endif %}
+{% endblock %}

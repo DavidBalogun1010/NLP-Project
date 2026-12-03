@@ -1,0 +1,56 @@
+[
+  {
+    "id": "CAND-009",
+    "target_job": "customer-service-officer",
+    "cv_text": "Data entry clerk specializing in spreadsheet reporting and invoice reconciliation. No evidence of customer-facing support, complaint handling, or service desk work.",
+    "label": "not_relevant"
+  },
+  {
+    "id": "CAND-001",
+    "target_job": "data-analyst",
+    "cv_text": "Data Analyst candidate with strong SQL, Excel, and Power BI skills. Experienced in data cleaning, KPI dashboards, and customer trend analysis. Uses Python for data validation and reporting. Bachelor of Science in Statistics. Worked in a reporting role for 3 years using Excel and SQL for monthly operational dashboards.",
+    "label": "highly_relevant"
+  },
+  {
+    "id": "CAND-006",
+    "target_job": "it-support-officer",
+    "cv_text": "Sales representative with customer outreach and account management experience. No evidence of hardware, troubleshooting, or IT support tasks.",
+    "label": "not_relevant"
+  },
+  {
+    "id": "CAND-004",
+    "target_job": "it-support-officer",
+    "cv_text": "IT Support Officer with Windows troubleshooting, hardware support, and network diagnostics. Handled user tickets, Active Directory resets, and Office 365 login issues. HND in Information Technology and 2 years of helpdesk experience in a busy office environment.",
+    "label": "highly_relevant"
+  },
+  {
+    "id": "CAND-008",
+    "target_job": "customer-service-officer",
+    "cv_text": "Customer service intern with communication and call handling experience. Works on customer queries and basic complaint logging. Has some sales support duties and a few CRM tasks but limited frontline responsibility.",
+    "label": "partially_relevant"
+  },
+  {
+    "id": "CAND-007",
+    "target_job": "customer-service-officer",
+    "cv_text": "Customer Service Officer with strong front-office support, complaint handling, and CRM updates. Handles inbound calls, resolves service issues, and updates customer records in a ticketing system. Diploma in Business Administration and 2 years of customer support experience.",
+    "label": "highly_relevant"
+  },
+  {
+    "id": "CAND-003",
+    "target_job": "data-analyst",
+    "cv_text": "Graduate in marketing with experience in content strategy and social media. Strong communication but no evidence of SQL, Power BI, or statistical analysis.",
+    "label": "not_relevant"
+  },
+  {
+    "id": "CAND-002",
+    "target_job": "data-analyst",
+    "cv_text": "Analyst with SQL and Excel experience, occasional Power BI work, and data reporting. Reports budgets and monthly sales metrics for a retail team. Bachelor degree in Economics. Used Python in coursework and supported dashboard refresh tasks.",
+    "label": "partially_relevant"
+  },
+  {
+    "id": "CAND-005",
+    "target_job": "it-support-officer",
+    "cv_text": "Junior technician familiar with PC setup and printer support. Shows some troubleshooting and basic network setup. Bachelor in Computer Science with limited user support exposure and no strong ticketing evidence.",
+    "label": "partially_relevant"
+  }
+]

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}Application Already Submitted | Smart Resume Screening{% endblock %}
+
+{% block content %}
+  <h1>Application already submitted</h1>
+  <p>You already have an application for {{ job.title }}. Duplicate applications are not accepted.</p>
+  <p><a href="{% url 'accounts:applicant_dashboard' %}">View your applications</a></p>
+{% endblock %}

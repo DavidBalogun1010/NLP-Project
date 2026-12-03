@@ -1,0 +1,194 @@
+{
+  "dataset_version": "synthetic-v1",
+  "seed": 20241116,
+  "jobs_evaluated": 3,
+  "comparison": {
+    "baseline": {
+      "precision@5": 0.6666666666666666,
+      "precision@10": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@5": 0.9202160047690533,
+      "ndcg@10": 0.9202160047690533
+    },
+    "proposed": {
+      "precision@5": 0.6666666666666666,
+      "precision@10": 0.6666666666666666,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@5": 0.9759602888777689,
+      "ndcg@10": 0.9759602888777689
+    }
+  },
+  "operational": {
+    "candidate_pairs": 27,
+    "successful_pairs": 27,
+    "failed_pairs": 0,
+    "success_rate": 1.0,
+    "failure_rate": 0.0,
+    "total_time_ms": 48501.510699999926,
+    "mean_time_ms": 16167.166100000031,
+    "median_time_ms": 16167.166100000031
+  },
+  "weight_sensitivity": {
+    "default": {
+      "weights": {
+        "skills": 0.4,
+        "qualifications": 0.25,
+        "experience": 0.2,
+        "similarity": 0.15
+      },
+      "jobs": [
+        {
+          "job_id": "data-analyst",
+          "ranking": [
+            "CAND-001",
+            "CAND-002",
+            "CAND-003"
+          ],
+          "ndcg@5": 1.0
+        },
+        {
+          "job_id": "it-support-officer",
+          "ranking": [
+            "CAND-004",
+            "CAND-006",
+            "CAND-005"
+          ],
+          "ndcg@5": 0.9639404333166532
+        },
+        {
+          "job_id": "customer-service-officer",
+          "ranking": [
+            "CAND-008",
+            "CAND-007",
+            "CAND-009"
+          ],
+          "ndcg@5": 0.7967075809905066
+        }
+      ],
+      "mean_ndcg@5": 0.9202160047690533
+    },
+    "skill_heavy": {
+      "weights": {
+        "skills": 0.55,
+        "qualifications": 0.2,
+        "experience": 0.15,
+        "similarity": 0.1
+      },
+      "jobs": [
+        {
+          "job_id": "data-analyst",
+          "ranking": [
+            "CAND-001",
+            "CAND-002",
+            "CAND-003"
+          ],
+          "ndcg@5": 1.0
+        },
+        {
+          "job_id": "it-support-officer",
+          "ranking": [
+            "CAND-004",
+            "CAND-006",
+            "CAND-005"
+          ],
+          "ndcg@5": 0.9639404333166532
+        },
+        {
+          "job_id": "customer-service-officer",
+          "ranking": [
+            "CAND-008",
+            "CAND-007",
+            "CAND-009"
+          ],
+          "ndcg@5": 0.7967075809905066
+        }
+      ],
+      "mean_ndcg@5": 0.9202160047690533
+    },
+    "similarity_heavy": {
+      "weights": {
+        "skills": 0.3,
+        "qualifications": 0.2,
+        "experience": 0.15,
+        "similarity": 0.35
+      },
+      "jobs": [
+        {
+          "job_id": "data-analyst",
+          "ranking": [
+            "CAND-001",
+            "CAND-002",
+            "CAND-003"
+          ],
+          "ndcg@5": 1.0
+        },
+        {
+          "job_id": "it-support-officer",
+          "ranking": [
+            "CAND-004",
+            "CAND-006",
+            "CAND-005"
+          ],
+          "ndcg@5": 0.9639404333166532
+        },
+        {
+          "job_id": "customer-service-officer",
+          "ranking": [
+            "CAND-008",
+            "CAND-007",
+            "CAND-009"
+          ],
+          "ndcg@5": 0.7967075809905066
+        }
+      ],
+      "mean_ndcg@5": 0.9202160047690533
+    }
+  },
+  "robustness": {
+    "format_variants": {
+      "passed": true,
+      "base_score": 55.31754243073001,
+      "variant_score": 55.31754243073001
+    },
+    "irrelevant_detail_invariance": {
+      "passed": true,
+      "base_score": 35.963874354339524,
+      "variant_score": 35.963874354339524
+    },
+    "order_stability": {
+      "passed": true,
+      "forward_ranking": [
+        "CAND-001",
+        "CAND-002",
+        "CAND-003"
+      ],
+      "reverse_ranking": [
+        "CAND-001",
+        "CAND-002",
+        "CAND-003"
+      ]
+    },
+    "synonym_variants": {
+      "passed": true,
+      "found_before": [
+        "Excel",
+        "Power BI",
+        "Python",
+        "SQL",
+        "data cleaning",
+        "statistics"
+      ],
+      "found_after": [
+        "Excel",
+        "Power BI",
+        "Python",
+        "SQL",
+        "data cleaning",
+        "statistics"
+      ]
+    }
+  },
+  "report_path": null
+}
